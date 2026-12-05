@@ -1,0 +1,20 @@
+{
+  "primary_min_input": 3,
+  "primary_visible": 3,
+  "reference": "A",
+  "max_conditional_exact_displacement": 0.005,
+  "max_endpoint_top1_loss": 0.005,
+  "max_endpoint_top3_loss": 0.005,
+  "max_extra_displacement_vs_b": 0.002,
+  "max_extra_windows_p95_ms": 2.0,
+  "confidence": 0.95,
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 24601,
+  "final_seeds": [17, 37, 73],
+  "seed_aggregation": "paired mean of three independent models for the CI; seed 17 for shipping and single-model latency",
+  "initial_leaves": 15,
+  "initial_trees": 100,
+  "endpoint_weights": [1, 2, 5],
+  "exact_bias": [-1, -0.5, 0, 0.25, 0.5, 1, 1.5, 2, 3, 4, 6, 12],
+  "adoption": "require a positive paired lower confidence limit versus B and all prespecified quality and latency gates; otherwise choose B"
+}

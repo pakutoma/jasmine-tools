@@ -1,0 +1,42 @@
+{
+  "method": "D0",
+  "variant": "f18-t200-ew5",
+  "minimum": 3,
+  "bias": 0.625,
+  "reserve": false,
+  "protection_cap": 0.001,
+  "rule": {
+    "insertion": 1.0,
+    "source_rank": 0.5,
+    "input_bonus": 0.25,
+    "length_cost": 0.5,
+    "logarithmic": false,
+    "history_insertion": 0.0,
+    "history_recency": 0.25,
+    "history_length": 0.5
+  },
+  "model": "completion-e0129a8a7288.txt",
+  "model_sha256": "e0129a8a7288c1237d9e1677b317ec4fe86d04c19aff86a009a7cff40a0ee02f",
+  "features": [
+    "exact_rank",
+    "completion_rank",
+    "input_length",
+    "is_exact",
+    "log_uni",
+    "log_word2",
+    "log_word3",
+    "pool_size",
+    "exact_cost_gap",
+    "exact_cost",
+    "exact_cost_per_kana",
+    "second_minus_first_exact_cost",
+    "latin_digit_fraction",
+    "completion_count",
+    "log_bigram_minus_unigram",
+    "log_trigram_minus_bigram",
+    "has_left",
+    "sentence_start"
+  ],
+  "trees": 200,
+  "final_population": "reserved-natrand-1000"
+}

@@ -1,0 +1,12 @@
+# Core numerical / data processing
+numpy>=1.26,<3
+scipy>=1.11
+pyarrow>=15.0
+
+# GBDT training & hyperparameter / budget optimization
+lightgbm>=4.3
+optuna>=3.6
+
+# GPU acceleration for symmetric Word2Vec compression (Phase 5)
+# Install the CUDA wheel matching your GPU/driver (e.g. cu118 / cu121 / cu124)
+torch>=2.2

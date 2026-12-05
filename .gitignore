@@ -1,0 +1,12 @@
+.tmp/
+*.exe
+*.bin
+*.tsv
+*.jsonl
+*.json
+!bench/results/*.json
+!training/**/*.json
+!runtime/completion/release/selection.json
+__pycache__/
+*.pyc
+.DS_Store

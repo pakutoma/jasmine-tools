@@ -1,0 +1,582 @@
+{
+  "normalization": "none",
+  "cer_definition": "micro CER = sum(EditDistance(ref_i, hyp_i)) / sum(Length(ref_i)) (NLP2025 Zenzai P1-19 p.3)",
+  "results": {
+    "mozc_d0": {
+      "label": "Mozc + 拡張辞書 (D0)",
+      "ajimee": {
+        "overall": {
+          "n": 200,
+          "correct": 110,
+          "acc_at_1": 0.55,
+          "cer": 0.04990583804143126,
+          "macro_cer": 0.05802060010876016,
+          "total_edit_distance": 212,
+          "total_ref_chars": 4248
+        },
+        "with_context": {
+          "n": 100,
+          "correct": 52,
+          "acc_at_1": 0.52,
+          "cer": 0.06081412457086807,
+          "macro_cer": 0.07117055507925753,
+          "total_edit_distance": 124,
+          "total_ref_chars": 2039
+        },
+        "without_context": {
+          "n": 100,
+          "correct": 58,
+          "acc_at_1": 0.58,
+          "cer": 0.039837030330466275,
+          "macro_cer": 0.04487064513826282,
+          "total_edit_distance": 88,
+          "total_ref_chars": 2209
+        }
+      },
+      "anthy_corpus1": {
+        "overall": {
+          "n": 1745,
+          "correct": 1111,
+          "acc_at_1": 0.636676217765043,
+          "cer": 0.056893236351475626,
+          "macro_cer": 0.06438897986527999,
+          "total_edit_distance": 1361,
+          "total_ref_chars": 23922
+        }
+      }
+    },
+    "jasmine_1gb": {
+      "label": "Jasmine 1GB (0.992 GB)",
+      "ajimee": {
+        "overall": {
+          "n": 200,
+          "correct": 169,
+          "acc_at_1": 0.845,
+          "cer": 0.016,
+          "macro_cer": 0.020098252310672086,
+          "total_edit_distance": 68,
+          "total_ref_chars": 4250
+        },
+        "with_context": {
+          "n": 100,
+          "correct": 80,
+          "acc_at_1": 0.8,
+          "cer": 0.023540951446787643,
+          "macro_cer": 0.02872595936112079,
+          "total_edit_distance": 48,
+          "total_ref_chars": 2039
+        },
+        "without_context": {
+          "n": 100,
+          "correct": 89,
+          "acc_at_1": 0.89,
+          "cer": 0.009045680687471733,
+          "macro_cer": 0.011470545260223397,
+          "total_edit_distance": 20,
+          "total_ref_chars": 2211
+        }
+      },
+      "anthy_corpus1": {
+        "overall": {
+          "n": 1745,
+          "correct": 1229,
+          "acc_at_1": 0.7042979942693409,
+          "cer": 0.04347462586740239,
+          "macro_cer": 0.047787061173029215,
+          "total_edit_distance": 1040,
+          "total_ref_chars": 23922
+        }
+      }
+    },
+    "jasmine_5gb": {
+      "label": "Jasmine 5GB (4.999 GB)",
+      "ajimee": {
+        "overall": {
+          "n": 200,
+          "correct": 177,
+          "acc_at_1": 0.885,
+          "cer": 0.012255479613481028,
+          "macro_cer": 0.015046189370549365,
+          "total_edit_distance": 52,
+          "total_ref_chars": 4243
+        },
+        "with_context": {
+          "n": 100,
+          "correct": 87,
+          "acc_at_1": 0.87,
+          "cer": 0.01815505397448479,
+          "macro_cer": 0.02161976835327219,
+          "total_edit_distance": 37,
+          "total_ref_chars": 2038
+        },
+        "without_context": {
+          "n": 100,
+          "correct": 90,
+          "acc_at_1": 0.9,
+          "cer": 0.006802721088435374,
+          "macro_cer": 0.008472610387826544,
+          "total_edit_distance": 15,
+          "total_ref_chars": 2205
+        }
+      },
+      "anthy_corpus1": {
+        "overall": {
+          "n": 1745,
+          "correct": 1240,
+          "acc_at_1": 0.7106017191977078,
+          "cer": 0.04234595769584483,
+          "macro_cer": 0.04675837100153577,
+          "total_edit_distance": 1013,
+          "total_ref_chars": 23922
+        }
+      }
+    },
+    "jasmine_10gb": {
+      "label": "Jasmine 10GB (9.968 GB)",
+      "ajimee": {
+        "overall": {
+          "n": 200,
+          "correct": 177,
+          "acc_at_1": 0.885,
+          "cer": 0.01177301624676242,
+          "macro_cer": 0.013404132780711247,
+          "total_edit_distance": 50,
+          "total_ref_chars": 4247
+        },
+        "with_context": {
+          "n": 100,
+          "correct": 86,
+          "acc_at_1": 0.86,
+          "cer": 0.016691212567501227,
+          "macro_cer": 0.017459823688008375,
+          "total_edit_distance": 34,
+          "total_ref_chars": 2037
+        },
+        "without_context": {
+          "n": 100,
+          "correct": 91,
+          "acc_at_1": 0.91,
+          "cer": 0.007239819004524887,
+          "macro_cer": 0.009348441873414125,
+          "total_edit_distance": 16,
+          "total_ref_chars": 2210
+        }
+      },
+      "anthy_corpus1": {
+        "overall": {
+          "n": 1745,
+          "correct": 1229,
+          "acc_at_1": 0.7042979942693409,
+          "cer": 0.04326561324303988,
+          "macro_cer": 0.047672883353285435,
+          "total_edit_distance": 1035,
+          "total_ref_chars": 23922
+        }
+      }
+    },
+    "zenz_v32_xsmall_q5": {
+      "label": "zenz-v3.2-xsmall (Q5_K_M)",
+      "ajimee": {
+        "overall": {
+          "n": 200,
+          "correct": 141,
+          "acc_at_1": 0.705,
+          "cer": 0.04324196597353497,
+          "macro_cer": 0.056420810168493485,
+          "total_edit_distance": 183,
+          "total_ref_chars": 4232
+        },
+        "with_context": {
+          "n": 100,
+          "correct": 66,
+          "acc_at_1": 0.66,
+          "cer": 0.05885262116716122,
+          "macro_cer": 0.06940668321350278,
+          "total_edit_distance": 119,
+          "total_ref_chars": 2022
+        },
+        "without_context": {
+          "n": 100,
+          "correct": 75,
+          "acc_at_1": 0.75,
+          "cer": 0.02895927601809955,
+          "macro_cer": 0.04343493712348424,
+          "total_edit_distance": 64,
+          "total_ref_chars": 2210
+        }
+      },
+      "ajimee_split": {
+        "overall": {
+          "n": 200,
+          "correct": 140,
+          "acc_at_1": 0.7,
+          "cer": 0.04299551145759509,
+          "macro_cer": 0.05434785762224373,
+          "total_edit_distance": 182,
+          "total_ref_chars": 4233
+        },
+        "with_context": {
+          "n": 100,
+          "correct": 65,
+          "acc_at_1": 0.65,
+          "cer": 0.05984174085064293,
+          "macro_cer": 0.06947749638725713,
+          "total_edit_distance": 121,
+          "total_ref_chars": 2022
+        },
+        "without_context": {
+          "n": 100,
+          "correct": 75,
+          "acc_at_1": 0.75,
+          "cer": 0.027589326096788783,
+          "macro_cer": 0.039218218857230355,
+          "total_edit_distance": 61,
+          "total_ref_chars": 2211
+        }
+      },
+      "anthy_corpus1": {
+        "overall": {
+          "n": 1745,
+          "correct": 1173,
+          "acc_at_1": 0.6722063037249284,
+          "cer": 0.054761307582978015,
+          "macro_cer": 0.07557730787371131,
+          "total_edit_distance": 1310,
+          "total_ref_chars": 23922
+        }
+      }
+    },
+    "zenz_v32_small_q5": {
+      "label": "zenz-v3.2-small (Q5_K_M)",
+      "ajimee": {
+        "overall": {
+          "n": 200,
+          "correct": 170,
+          "acc_at_1": 0.85,
+          "cer": 0.01772211720226843,
+          "macro_cer": 0.01949226933800318,
+          "total_edit_distance": 75,
+          "total_ref_chars": 4232
+        },
+        "with_context": {
+          "n": 100,
+          "correct": 82,
+          "acc_at_1": 0.82,
+          "cer": 0.02126607319485658,
+          "macro_cer": 0.020617545882078585,
+          "total_edit_distance": 43,
+          "total_ref_chars": 2022
+        },
+        "without_context": {
+          "n": 100,
+          "correct": 88,
+          "acc_at_1": 0.88,
+          "cer": 0.014479638009049774,
+          "macro_cer": 0.01836699279392778,
+          "total_edit_distance": 32,
+          "total_ref_chars": 2210
+        }
+      },
+      "ajimee_split": {
+        "overall": {
+          "n": 200,
+          "correct": 171,
+          "acc_at_1": 0.855,
+          "cer": 0.01866288684148358,
+          "macro_cer": 0.019704183328405546,
+          "total_edit_distance": 79,
+          "total_ref_chars": 4233
+        },
+        "with_context": {
+          "n": 100,
+          "correct": 82,
+          "acc_at_1": 0.82,
+          "cer": 0.023727137913989126,
+          "macro_cer": 0.02127946910097855,
+          "total_edit_distance": 48,
+          "total_ref_chars": 2023
+        },
+        "without_context": {
+          "n": 100,
+          "correct": 89,
+          "acc_at_1": 0.89,
+          "cer": 0.014027149321266969,
+          "macro_cer": 0.018128897555832538,
+          "total_edit_distance": 31,
+          "total_ref_chars": 2210
+        }
+      },
+      "anthy_corpus1": {
+        "overall": {
+          "n": 1745,
+          "correct": 1217,
+          "acc_at_1": 0.6974212034383954,
+          "cer": 0.045188529387174985,
+          "macro_cer": 0.05159946634515528,
+          "total_edit_distance": 1081,
+          "total_ref_chars": 23922
+        }
+      }
+    },
+    "zenz_v31_small_q5": {
+      "label": "zenz-v3.1-small (Q5_K_M)",
+      "ajimee": {
+        "overall": {
+          "n": 200,
+          "correct": 170,
+          "acc_at_1": 0.85,
+          "cer": 0.02695035460992908,
+          "macro_cer": 0.018771419476785865,
+          "total_edit_distance": 114,
+          "total_ref_chars": 4230
+        },
+        "with_context": {
+          "n": 100,
+          "correct": 81,
+          "acc_at_1": 0.81,
+          "cer": 0.04745427582797825,
+          "macro_cer": 0.028367531235310724,
+          "total_edit_distance": 96,
+          "total_ref_chars": 2023
+        },
+        "without_context": {
+          "n": 100,
+          "correct": 89,
+          "acc_at_1": 0.89,
+          "cer": 0.008155867693701857,
+          "macro_cer": 0.009175307718261009,
+          "total_edit_distance": 18,
+          "total_ref_chars": 2207
+        }
+      },
+      "ajimee_split": {
+        "overall": {
+          "n": 200,
+          "correct": 170,
+          "acc_at_1": 0.85,
+          "cer": 0.014890096903805246,
+          "macro_cer": 0.015042589928062481,
+          "total_edit_distance": 63,
+          "total_ref_chars": 4231
+        },
+        "with_context": {
+          "n": 100,
+          "correct": 81,
+          "acc_at_1": 0.81,
+          "cer": 0.022244191794364803,
+          "macro_cer": 0.020909872137863963,
+          "total_edit_distance": 45,
+          "total_ref_chars": 2023
+        },
+        "without_context": {
+          "n": 100,
+          "correct": 89,
+          "acc_at_1": 0.89,
+          "cer": 0.008152173913043478,
+          "macro_cer": 0.009175307718261009,
+          "total_edit_distance": 18,
+          "total_ref_chars": 2208
+        }
+      },
+      "anthy_corpus1": {
+        "overall": {
+          "n": 1745,
+          "correct": 1206,
+          "acc_at_1": 0.6911174785100287,
+          "cer": 0.046149987459242536,
+          "macro_cer": 0.0548888394858591,
+          "total_edit_distance": 1104,
+          "total_ref_chars": 23922
+        }
+      }
+    },
+    "zenz_v25_medium_q5": {
+      "label": "zenz-v2.5-medium (Q5_K_M)",
+      "ajimee": {
+        "overall": {
+          "n": 200,
+          "correct": 174,
+          "acc_at_1": 0.87,
+          "cer": 0.04467029071141574,
+          "macro_cer": 0.02498858609597464,
+          "total_edit_distance": 189,
+          "total_ref_chars": 4231
+        },
+        "with_context": {
+          "n": 100,
+          "correct": 85,
+          "acc_at_1": 0.85,
+          "cer": 0.08061325420375866,
+          "macro_cer": 0.03308120165062273,
+          "total_edit_distance": 163,
+          "total_ref_chars": 2022
+        },
+        "without_context": {
+          "n": 100,
+          "correct": 89,
+          "acc_at_1": 0.89,
+          "cer": 0.011770031688546853,
+          "macro_cer": 0.01689597054132658,
+          "total_edit_distance": 26,
+          "total_ref_chars": 2209
+        }
+      },
+      "ajimee_split": {
+        "overall": {
+          "n": 200,
+          "correct": 175,
+          "acc_at_1": 0.875,
+          "cer": 0.012756909992912827,
+          "macro_cer": 0.015037888883736125,
+          "total_edit_distance": 54,
+          "total_ref_chars": 4233
+        },
+        "with_context": {
+          "n": 100,
+          "correct": 86,
+          "acc_at_1": 0.86,
+          "cer": 0.01384083044982699,
+          "macro_cer": 0.013179807226145672,
+          "total_edit_distance": 28,
+          "total_ref_chars": 2023
+        },
+        "without_context": {
+          "n": 100,
+          "correct": 89,
+          "acc_at_1": 0.89,
+          "cer": 0.011764705882352941,
+          "macro_cer": 0.01689597054132658,
+          "total_edit_distance": 26,
+          "total_ref_chars": 2210
+        }
+      },
+      "anthy_corpus1": {
+        "overall": {
+          "n": 1745,
+          "correct": 1218,
+          "acc_at_1": 0.6979942693409742,
+          "cer": 0.045773764735390014,
+          "macro_cer": 0.053452558421644245,
+          "total_edit_distance": 1095,
+          "total_ref_chars": 23922
+        }
+      }
+    }
+  },
+  "speed_benchmark": {
+    "device": {
+      "model": "SCG31",
+      "soc": "SM8750",
+      "android": "17",
+      "cores": "8",
+      "mem_total": "11379972 kB"
+    },
+    "protocol": {
+      "mode": "incremental_per_keystroke",
+      "dataset": "AJIMEE-Bench (JWTD_v2/v1, 200 items, 5,820 keystrokes, no split)",
+      "execution": "Same Android device, CPU-only, batch size 1 sequential (no NPU/GPU offload)",
+      "baseline_model": "zenz_v32_small_q5",
+      "relative_speed_definition": "T_baseline_mean / T_target_mean (higher is faster)",
+      "app_build": "benchmarkRelease (debuggable=false, minifyEnabled=true, cmd package compile -m speed -f, CPU 1T, SudachiDict+NEologd enabled, direct engine invocation, empty user dictionary)",
+      "zenz_runtime": "llama-server ARM64 CPU (Q5_K_M, threads=6, cpu-mask=0x3F Performance cluster, cache_prompt=true, internal timings prompt_ms+predicted_ms)",
+      "warmup_and_runs": "Mozc: warmup=1, runs=3; Jasmine 5GB: warmup=1, runs=3; Zenz: warmup_n=5, runs=1"
+    },
+    "provenance": {
+      "note": "mozc_d0 and zenz_v32_small_q5 were measured via scripts/bench_android_speed.py on Galaxy S25 (SCG31); jasmine_5gb (5.377 ms/key) is recorded from the Galaxy S25 benchmarkRelease run after introducing the 3-tier incremental cache and L1/L2 LightGBM resume (jasmine PR #102). Re-aggregating via build_summary.py --speed-only requires fresh local JSONs for all 3 models."
+    },
+    "results": {
+      "mozc_d0": {
+        "label": "素の Mozc + 拡張辞書",
+        "runtime": "android_benchmarkRelease_aot_speed",
+        "ajimee": {
+          "n": 200,
+          "n_steps": 5820,
+          "runs_count": 3,
+          "mean_ms": 2.143,
+          "mean_ms_stdev": 0.039,
+          "p50_ms": 1.323,
+          "p95_ms": 4.908,
+          "final_key_mean_ms": 2.684,
+          "total_sec": 12.472,
+          "relative_speed": 33.46,
+          "relative_speed_p50": 39.45,
+          "all_run_mean_ms": [
+            2.076,
+            2.143,
+            2.144
+          ],
+          "lattice_mean_ms": 2.143,
+          "rerank_mean_ms": 0.0,
+          "temp_before_c": 41.5,
+          "temp_after_c": 41.0,
+          "accuracy_check": {
+            "acc_at_1": 0.555,
+            "correct": 111,
+            "cer": 0.04943502824858757
+          }
+        }
+      },
+      "zenz_v32_small_q5": {
+        "label": "zenz-v3.2-small (Q5_K_M, llama.cpp CPU 6T, KV cache)",
+        "runtime": "android_llama_server_cpu_t6_0x3F",
+        "ajimee": {
+          "n": 200,
+          "n_steps": 5820,
+          "runs_count": 1,
+          "mean_ms": 71.711,
+          "mean_ms_stdev": 0.0,
+          "p50_ms": 52.187,
+          "p95_ms": 189.262,
+          "final_key_mean_ms": 89.072,
+          "total_sec": 417.36,
+          "relative_speed": 1.0,
+          "relative_speed_p50": 1.0,
+          "all_run_mean_ms": [
+            71.711
+          ],
+          "prompt_mean_ms": 9.056,
+          "predicted_mean_ms": 62.655,
+          "wall_mean_ms": 83.592,
+          "kv_cache_hit_ratio": 0.8852,
+          "decode_tok_per_sec": 287.6,
+          "temp_before_c": 33.3,
+          "temp_after_c": 41.9,
+          "accuracy_check": {
+            "acc_at_1": 0.85,
+            "correct": 170,
+            "cer": 0.04678638941398866
+          }
+        }
+      },
+      "jasmine_5gb": {
+        "label": "Jasmine 変換 標準版 (5GB, 4.999 GB)",
+        "runtime": "android_benchmarkRelease_aot_speed",
+        "ajimee": {
+          "n": 200,
+          "n_steps": 5820,
+          "runs_count": 3,
+          "mean_ms": 5.377,
+          "mean_ms_stdev": 0.063,
+          "p50_ms": 4.401,
+          "p95_ms": 12.601,
+          "final_key_mean_ms": 5.819,
+          "total_sec": 31.294,
+          "relative_speed": 13.34,
+          "relative_speed_p50": 11.86,
+          "all_run_mean_ms": [
+            5.377,
+            5.271,
+            5.384
+          ],
+          "lattice_mean_ms": 0.62,
+          "rerank_mean_ms": 4.757,
+          "accuracy_check": {
+            "acc_at_1": 0.885,
+            "correct": 177,
+            "cer": 0.012255479613481028
+          }
+        }
+      }
+    }
+  }
+}
