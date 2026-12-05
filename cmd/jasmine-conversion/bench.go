@@ -28,14 +28,14 @@ var variants = map[string][]string{
 	"B-w2v+ngram": {"mozc", "local", "cooc", "right", "vec_w2v", "ngram", "cngram"},
 	"B-w2v":       {"mozc", "local", "cooc", "right", "vec_w2v"},
 	"B-novec":     {"mozc", "local", "cooc", "right"},
-	// 右の文脈 (10/29、ユーザー「先に右文脈のbcを実装しますか」): rfar = (c) 文末までの共起、ralt = (b) 続きの上位 k 通り
+	// 右の文脈: rfar = (c) 文末までの共起、ralt = (b) 続きの上位 k 通り
 	"B-ngram+rc":      {"mozc", "local", "cooc", "right", "ngram", "cngram", "rfar"},
 	"B-ngram+rb":      {"mozc", "local", "cooc", "right", "ngram", "cngram", "ralt"},
 	"B-ngram+rbc":     {"mozc", "local", "cooc", "right", "ngram", "cngram", "rfar", "ralt"},
 	"B-w2v+ngram+rbc": {"mozc", "local", "cooc", "right", "vec_w2v", "ngram", "cngram", "rfar", "ralt"},
-	// 連接のコスト (10/30、ユーザー「GBDTのconnを入れてもらえますか」): 前の語 → 候補、候補 → 続きの 1 語目、と D0 との差
+	// 連接のコスト: 前の語 → 候補、候補 → 続きの 1 語目、と D0 との差
 	"B-w2v+ngram+rbc+conn": {"mozc", "local", "cooc", "right", "vec_w2v", "ngram", "cngram", "rfar", "ralt", "conn"},
-	// 共起を抜く (10/29、ユーザー「Bから共起を抜いてw2vとngram（とrbc）を入れたものも計測して」「右の共起も抜いてください」)。
+	// 共起を抜いた変種 (w2v + ngram + rbc 構成、右の共起も除外)。
 	// -cooc は左文脈との共起 (cooc) と右の 2 語との共起 (right) を抜き、rbc は残す。-pair は共起の表を一切使わない
 	// (続きの文末までの共起 rfar と、続きの 5 通りの共起 ralt.pmi_max も抜く)。"!" で始まるものはその列を外す
 	"B-w2v+ngram+rbc-cooc": {"mozc", "local", "vec_w2v", "ngram", "cngram", "rfar", "ralt"},

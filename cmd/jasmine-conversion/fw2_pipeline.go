@@ -1410,7 +1410,7 @@ func parityRecoverWordsInto(raw, wordCol string, dst []string) (words []string, 
 	return words, alignedOK
 }
 
-// ---------------------------------------------------------------- Z: 容量安全弁 (ブロック中間統合)
+// ---------------------------------------------------------------- 出力先容量安全弁 (ブロック中間統合)
 
 func dirTotalSize(dir string) int64 {
 	var tot int64
@@ -1427,7 +1427,7 @@ func dirTotalSize(dir string) int64 {
 }
 
 func finishStagedZMerge(blocksRoot, stageDir string, srcDirs []string, mergedID int, t0 time.Time) {
-	// バケット単位でマージし、Flush+Rename直後に元ブロックの該当ファイルを順次削除 (Z:容量増分ゼロ)
+	// バケット単位でマージし、Flush+Rename直後に元ブロックの該当ファイルを順次削除 (出力先の容量増分ゼロ)
 	for kindIdx := 0; kindIdx < numKinds; kindIdx++ {
 		kName := kindNames[kindIdx]
 		for b := 0; b < spillBuckets; b++ {
@@ -1986,7 +1986,7 @@ func cmdBuildFw2(args []string) {
 		fmt.Printf("[MERGE-BG] block_%03d (%d shards, ckpt=%v): runs=%.2f GiB uniqKeys=%d uniqSents=%d dup=%d excl=%d flush=%.1fs bg=%.1fs\n",
 			j.blockID, len(j.shards), j.saveCkpt, float64(runsB)/(1<<30), uniqSum, j.uniqSents, j.dupSents, j.exclSents, j.flushDtSec, time.Since(tc0).Seconds())
 
-		// Z: 容量安全弁チェック
+		// 出力先容量安全弁チェック
 		if zSz := dirTotalSize(blocksRoot); zSz > int64(*zMergeGB)<<30 {
 			fmt.Printf("[Z-SAFETY] blocks size %.2f GiB > %d GiB, merging blocks on Z...\n", float64(zSz)/(1<<30), *zMergeGB)
 			mergeBlocksOnZ(blocksRoot, st.NextMergeID)
@@ -2038,7 +2038,7 @@ func cmdBuildFw2(args []string) {
 		_ = os.Remove(w2vBlockPath)
 		check(os.Rename(w2vLocalPath, w2vBlockPath))
 
-		// 4. ckptBlocks 周期または最終ブロック時は bloom_pending.bin を D: へ保存
+		// 4. ckptBlocks 周期または最終ブロック時は bloom_pending.bin をローカル作業先へ保存
 		blocksSinceCkpt++
 		saveCkpt := isFinal || (blocksSinceCkpt >= *ckptBlocks)
 		shardsSnap := slices.Clone(blockShards)

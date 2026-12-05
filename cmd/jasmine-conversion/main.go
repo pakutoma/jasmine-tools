@@ -1,5 +1,5 @@
-// kkcgo: JasmineConversion (下書きの GBDT) の学習の段の Go 版 (ユーザー「学習に関わるPythonのスクリプトをすべてマルチスレッドのGolangで書き直して」10/28)。
-// Python 版と同じ出力を作る。word2vec (gensim) と LightGBM の学習は Python のまま (ユーザー決定)。
+// kkcgo: JasmineConversion (下書きの GBDT) の学習パイプラインのマルチスレッド Go 実装。
+// Python 版と同じ出力を作る。word2vec (gensim) と LightGBM の学習は Python 側で実行する。
 //
 //	go run ./tools/kkcgo stats   [-gold G -out D -skip N]  語の数え上げ (unigram.tsv、word2vec 用の w2v_corpus.txt)
 //	go run ./tools/kkcgo tables                           共起などの表

@@ -10,7 +10,7 @@ Jasmine 同梱の英語辞書アセット（`reading.dat.zip`, `word.dat`, `toke
 
 ## 使い方
 
-`jasmine-conversion` リポジトリのルートから実行します（`pyarrow` が入った Python 環境が必要）。
+`jasmine-tools` リポジトリのルートから実行します（`pyarrow` が入った Python 環境が必要）。
 
 ```bash
 go run ./dict/english_dict \

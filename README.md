@@ -1,6 +1,6 @@
-# jasmine-conversion
+# jasmine-tools
 
-**Jasmine 変換**（Mozc ラティスに対する高密度統計テーブル + LightGBM / GBDT 第 2 パスリランカー）の学習・テーブル圧縮（Pack v2）・参照評価実装（Go）および公式ベンチマークを管理するリポジトリです。
+**Jasmine 変換**（Mozc ラティスに対する高密度統計テーブル + LightGBM / GBDT 第 2 パスリランカー）の学習・テーブル圧縮（Pack v2）・辞書ビルダー・補完ランカー・参照評価実装（Go）および公式ベンチマークを管理するツール群リポジトリです。
 
 配布モデルは Hugging Face（[pakutoma/jasmine-conversion](https://huggingface.co/pakutoma/jasmine-conversion)）で公開しており、以下の IME で共通に利用されます。
 

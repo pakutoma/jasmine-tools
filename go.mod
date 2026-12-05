@@ -1,4 +1,4 @@
-module github.com/pakutoma/jasmine-conversion
+module github.com/pakutoma/jasmine-tools
 
 go 1.26.0
 
