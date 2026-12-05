@@ -1,0 +1,25 @@
+name: バグ報告
+description: ツール・スクリプト・ベンチマークの不具合を報告する
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 問題の概要
+      description: どのような不具合が発生していますか？
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 利用環境
+      description: OS、Go / Python のバージョン、使用している変換モデル（1GB / 5GB / 10GB）など
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 再現手順と期待する動作
+      description: 実行したコマンド、エラーログ、期待する動作を記載してください。
+    validations:
+      required: true

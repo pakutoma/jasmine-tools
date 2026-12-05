@@ -1,0 +1,11 @@
+name: 変換結果・ベンチマークに関する提案
+description: 変換精度の課題やベンチマーク・モデルに関するアイデアを提案する
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: 対象の読み・文脈・期待する変換結果または提案内容
+      description: 具体的な入力例や解決したい課題を記載してください。
+    validations:
+      required: true
