@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 外部からの Pull Request について
+    url: https://github.com/pakutoma/jasmine-tools/blob/main/CONTRIBUTING.md
+    about: 本リポジトリは外部 PR を受け付けていません。問題報告・提案は下記の Issue フォームをご利用ください。
